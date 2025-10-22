@@ -1,0 +1,460 @@
+@charset "UTF-8";
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+	}
+body {
+    display: flex;
+    justify-content: center;
+    background-image: url(../imagenes/fondo.png);
+    background-repeat: repeat;
+}
+#flexmama {
+    background-color: #001223;
+    width: 90vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    background-color: #8F0912;
+    width: 90vw;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#logo {
+    color: rgba(0,32,98,1.00);
+    text-align: center;
+    padding: 10px;
+	}
+
+#flexmama header nav {
+	width: 70vw;
+}
+ul{
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	height: 10vh;
+	list-style-type: none;
+}
+
+nav ul li {
+	
+	}
+ul li a {
+    text-decoration: none;
+    color: rgba(255,255,255,1.00);
+    font-family: Bantayog;
+    padding-left: 4px;
+    padding-right: 4px;
+	}
+ul li a:hover  {
+    color: #F58A0A;
+    text-decoration: none;
+}
+#flexmama .sec1 {
+    background-color: #001223;
+    width: 90vw;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: space-evenly;
+}
+#flexmama .sec1 video {
+	width: 100%;
+	height: 100%;
+	flex-wrap: wrap;
+	
+}
+#flexmama .sec2 {
+    background-color: #001223;
+    width: 90vw;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 10px;
+    gap: 2px;
+    justify-content: space-evenly;
+	}
+
+#flexmama .sec2 article {
+	 position: relative;
+  min-width: 200px;
+  max-width: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sec2 article img {
+    width: 100%;
+  height: auto;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.sec2 article img:hover {
+	width: 100%;
+  transform: scale(1.1);
+  filter: grayscale(100%);
+}
+.sec2 article .texto1 {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: Poppins, sans-serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0);
+    transform: translateY(100%);
+    transition: all 0.5s ease-in-out 0s;
+    -webkit-transition: all 0.5s ease-in-out 0s;
+    -o-transition: all 0.5s ease-in-out 0s;
+	
+}
+.sec2 article .texto1:hover  {
+    background-color: rgba(0,0,0,0.59);
+    transform: translate(0px,-400px);
+    -webkit-transform: translate(0px,-400px);
+    -o-transform: translate(0px,-400px);
+}
+.sec2 article h3 {
+    
+}
+
+@media (max-width: 600px) {
+  #flexmama {
+    width: 100vw;
+  }
+
+  header {
+    flex-direction: column;
+    padding: 15px;
+  }
+	  #logo{ flex: 1 1 100%;
+	  justify-content: center; 
+	  order: 2; 
+	}
+
+  ul li a {
+    flex-direction: column;
+    gap: 10px;
+	  order: 1;
+  }
+
+  .sec2 article {
+    flex: 1 1 90%;
+  }
+
+  .sec2 article .texto1 {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+
+#flexmama .sec3 {
+	width: 90vw;
+    height: 30vh;
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+	
+}
+#flexmama .sec3 img {
+	width: 100%;
+	height: 100%;
+	
+	
+}
+#flexmama .sec3 .titulo1 {
+    position: absolute;
+    align-content: center;
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    font-family: Poppins;
+}
+#flexmama .secmus1 {
+    width: 90vw;
+    height: auto;
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#flexmama .secmus1 img {
+    width: 100%;
+    height: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#flexmama .secmus1 .music1 {
+	position: absolute;
+    align-content: center;
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    font-family: Poppins;
+}
+#flexmama .secmus2 article {
+    min-width: 300px;
+    max-width: 400px;
+    height: auto;
+    text-align: center;
+    font-family: Poppins;
+    color: white;
+    padding-top: 0px;
+    padding-bottom: 5px;
+    
+}
+.secmus2 article img {
+	
+    padding-bottom: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.secmus2 article img:hover {
+	width: 100%;
+  transform: scale(1.0);
+  filter: grayscale(100%);
+}
+
+
+
+#flexmama .secmus2 {
+	width: 90vw;
+    height: auto;
+	display:flex;
+	flex-wrap: wrap;
+	padding-top: 10px;
+	gap: 5px;
+	justify-content: space-evenly;
+}
+#flexmama .gastro1 {
+    background-color: #E8D7A9;
+	width: 90vw;
+    height: auto;
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#flexmama .gastro1 img {
+	width: 100%;
+    height: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#flexmama .gastro1 .textogastro {position: absolute;
+    align-content: center;
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    font-family: Poppins;
+}
+
+
+#flexmama .gastro2 {
+	background-color: #E8D7A9;
+	width: 90vw;
+    height: auto;
+	display:flex;
+	flex-wrap: wrap;
+	padding-top: 10px;
+	gap: 5px;
+	justify-content: space-evenly;
+}
+#flexmama .gastro2 article {
+	min-width: 300px;
+	max-width: 400px;
+	height: auto;
+	text-align: center;
+	font-family: Poppins;
+	color: black;
+	padding-top: 0px;
+    padding-bottom: 5px;
+}
+.gastro2 article img {
+	padding-bottom: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.gastro2 article img:hover {
+	width: 100%;
+  transform: scale(1.0);
+  filter: grayscale(100%);
+}
+
+
+#flexmama .dep1 {
+	 width: 90vw;
+    height: auto;
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#flexmama .dep1 .textodep {
+	position: absolute;
+    align-content: center;
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    font-family: Poppins;
+}
+#flexmama .dep2 {
+	background-color: #E99E31;
+	width: 90vw;
+    height: auto;
+	display:flex;
+	flex-wrap: wrap;
+	padding-top: 10px;
+	gap: 5px;
+	justify-content: space-evenly;
+}
+#flexmama .dep2 article {
+	min-width: 300px;
+	max-width: 400px;
+	height: auto;
+	text-align: center;
+	font-family: Poppins;
+	color: black;
+	padding-top: 0px;
+    padding-bottom: 5px;
+}
+.dep2 article img {
+	padding-bottom: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.dep2 article img:hover {
+	width: 100%;
+  transform: scale(1.0);
+  filter: grayscale(100%);
+}
+#flexmama .moda1 {
+	background-color: #184456;
+	 width: 90vw;
+    height: auto;
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#flexmama .moda1 .textomoda1 {
+	position: absolute;
+    align-content: center;
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    font-family: Poppins;
+}
+#flexmama .moda2 {
+	background-color: #184456;
+	width: 90vw;
+    height: auto;
+	display:flex;
+	flex-wrap: wrap;
+	padding-top: 10px;
+	gap: 5px;
+	justify-content: space-evenly;
+}
+#flexmama .moda2 article {
+	min-width: 300px;
+	max-width: 400px;
+	height: auto;
+	text-align: center;
+	font-family: Poppins;
+	color: white;
+	padding-top: 0px;
+    padding-bottom: 5px;
+}
+.moda2 article img {
+    padding-bottom: 10px;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.moda2 article img:hover {
+	width: 100%;
+  transform: scale(1.0);
+  filter: grayscale(100%);
+	
+}
+#flexmama .feria1 {
+	background-color: #9297EF;
+	width: 90vw;
+    height: auto;
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#flexmama .feria1 .textoferia1 {
+	position: absolute;
+    align-content: center;
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    font-family: Poppins;
+}
+#flexmama .feria2 {
+	background-color: #9297EF;
+	width: 90vw;
+    height: auto;
+	display:flex;
+	flex-wrap: wrap;
+	padding-top: 10px;
+	gap: 5px;
+	justify-content: space-evenly;
+}
+#flexmama .feria2 article {
+    min-width: 300px;
+    max-width: 400px;
+    height: auto;
+    text-align: center;
+    font-family: Poppins;
+    color: black;
+    padding-top: 0px;
+    padding-bottom: 5px;
+}
+.feria2 article img {
+	padding-bottom: 5px;
+}
+.feria2 article img:hover {
+	width: 100%;
+  transform: scale(1.0);
+  filter: grayscale(100%);
+}
+
+
+
+footer {
+    background-color: #8F0912;
+    width: 90vw;
+    height: 15vh;
+	
+}
+#flexmama .foot {
+	align-content: center;
+    color: white;
+    padding: 20px;
+    flex-direction: column;
+    font-family: Poppins;
+}
